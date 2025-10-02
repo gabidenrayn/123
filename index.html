@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fly Emirates — Билеты онлайн</title>
+
+  <!-- Подключение стилей -->
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="search.css">
+  <link rel="stylesheet" href="cards.css">
+  <link rel="stylesheet" href="columns.css">
+</head>
+<body>
+  <div class="wrapper">
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header__logo">
+        <img class="header__logo-img" src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=80&q=80" alt="logo">
+        <p class="header__brand">Fly Emirates</p>
+      </div>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="#">Главная</a></li>
+          <li><a href="#">Направления</a></li>
+          <li><a href="#">Акции</a></li>
+          <li><a href="#">О компании</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <img class="hero__img" src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1400&q=80" alt="Пассажирский самолет в небе">
+      <div class="hero__overlay"></div>
+      <h1 class="hero__title">Путешествуй с комфортом — находи лучшие предложения</h1>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="search">
+      <form class="search__form">
+        <div class="search__col">
+          <label class="search__label" for="from">Откуда</label>
+          <div class="search__field"><input id="from" type="text" placeholder="Алматы"></div>
+        </div>
+        <div class="search__col">
+          <label class="search__label" for="to">Куда</label>
+          <div class="search__field"><input id="to" type="text" placeholder="Дубай"></div>
+        </div>
+        <div class="search__col">
+          <label class="search__label" for="depart">Туда</label>
+          <div class="search__chip"><input id="depart" type="date"></div>
+        </div>
+        <div class="search__col">
+          <label class="search__label" for="return">Обратно</label>
+          <div class="search__chip"><input id="return" type="date"></div>
+        </div>
+        <div class="search__col">
+          <label class="search__label" for="passengers">Пассажиры</label>
+          <div class="search__chip">
+            <select id="passengers">
+              <option>1 пассажир</option>
+              <option>2 пассажира</option>
+            </select>
+          </div>
+        </div>
+        <div class="search__col">
+          <label class="search__label" for="class">Класс</label>
+          <div class="search__chip">
+            <select id="class">
+              <option>Эконом</option>
+              <option>Бизнес</option>
+            </select>
+          </div>
+        </div>
+        <div class="search__btn">
+          <span class="search__tiny">Нажми, чтобы увидеть рейсы</span>
+          <button class="btn">Найти билеты</button>
+        </div>
+      </form>
+    </section>
+
+    <!-- CARDS -->
+    <section class="section">
+      <h2>Популярные направления</h2>
+      <div class="cards">
+        <article class="card">
+          <img class="card__img" src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=900&q=80" alt="">
+          <div class="card__content">
+            <h3 class="card__title">Алматы — Дубай</h3>
+            <p class="card__text">Спецпредложения, пересадки. От 85 000 ₸</p>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card__img" src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=900&q=80" alt="">
+          <div class="card__content">
+            <h3 class="card__title">Алматы — Нью-Йорк</h3>
+            <p class="card__text">Специальные цены при раннем бронировании</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- COLUMNS -->
+    <section class="section">
+      <div class="columns">
+        <div class="columns__col">
+          <div class="panel">
+            <h3>Предложения <span class="badge">новые</span></h3>
+            <ul>
+              <li>Астана → Париж</li>
+              <li>Алматы → Дубай</li>
+            </ul>
+          </div>
+        </div>
+        <div class="columns__col">
+          <div class="panel">
+            <h3>Новости</h3>
+            <ul>
+              <li>Доп. рейс на зиму</li>
+              <li>Обновлены правила багажа</li>
+            </ul>
+          </div>
+        </div>
+        <div class="columns__col">
+          <div class="panel">
+            <h3>О компании</h3>
+            <p>Мы предлагаем удобные маршруты и прозрачные тарифы.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">© 2025 Fly Emirates. Все права защищены.</footer>
+  </div>
+</body>
+</html>
